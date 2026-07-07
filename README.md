@@ -350,10 +350,6 @@ FRONTEND_URL=http://localhost:5173
 2. Run `pnpm run build`
 3. Deploy the `dist` folder to your hosting service
 
-## 📄 License
-
-MIT License - feel free to use this project for personal or commercial purposes.
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
